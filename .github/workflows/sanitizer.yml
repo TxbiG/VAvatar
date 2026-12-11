@@ -18,12 +18,12 @@ jobs:
 
     steps:
       - name: Checkout VAvatar
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: VAvatar
 
       - name: Checkout Moss framework
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: TxbiG/Moss
           path: MossFramework
